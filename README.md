@@ -6,6 +6,16 @@ This repository serves as a technical workspace for demonstrating practical cybe
 
 ## Projects
 
+### Identity Security
+
+#### Privileged Access Drift Audit
+
+Offline Python audit that compares two privileged group membership snapshots with a change-approval register. It flags new memberships without active approval and temporary privileges that remain after approval expires.
+
+**Skills:** Identity and Access Management | Least Privilege | Change Control | Python | JSON | Automated Testing
+
+[View the Privileged Access Drift Audit](identity-security/privileged-access-drift-audit/)
+
 ### Threat Intelligence
 
 #### IOC Enrichment & Triage Tool

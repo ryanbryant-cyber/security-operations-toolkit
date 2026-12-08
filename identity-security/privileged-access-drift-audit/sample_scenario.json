@@ -1,0 +1,56 @@
+{
+  "baseline": {
+    "observed_at": "2026-12-08T09:00:00Z",
+    "memberships": [
+      {
+        "role": "Backup Operators",
+        "principal": "finley"
+      },
+      {
+        "role": "Domain Admins",
+        "principal": "rowan"
+      },
+      {
+        "role": "Domain Admins",
+        "principal": "skye"
+      }
+    ]
+  },
+  "current": {
+    "observed_at": "2026-12-08T12:00:00Z",
+    "memberships": [
+      {
+        "role": "Backup Operators",
+        "principal": "ellis"
+      },
+      {
+        "role": "Backup Operators",
+        "principal": "finley"
+      },
+      {
+        "role": "Domain Admins",
+        "principal": "blair"
+      },
+      {
+        "role": "Domain Admins",
+        "principal": "skye"
+      }
+    ]
+  },
+  "approvals": [
+    {
+      "role": "Backup Operators",
+      "principal": "ellis",
+      "ticket": "CHG-104",
+      "valid_from": "2026-12-08T10:00:00Z",
+      "expires_at": "2026-12-08T18:00:00Z"
+    },
+    {
+      "role": "Domain Admins",
+      "principal": "skye",
+      "ticket": "CHG-099",
+      "valid_from": "2026-12-07T10:00:00Z",
+      "expires_at": "2026-12-08T12:00:00Z"
+    }
+  ]
+}
